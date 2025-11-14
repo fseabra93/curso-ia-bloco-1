@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bloco 1 - IA</title>
+    <style>
+        /* Reset e estilos gerais */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Cabeçalho */
+        header {
+            background: linear-gradient(135deg, #2c3e50, #3498db);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        /* Navegação */
+        nav {
+            background-color: #2c3e50;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            padding: 0;
+        }
+        
+        nav li {
+            margin: 0;
+        }
+        
+        nav a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 1rem 1.5rem;
+            transition: background-color 0.3s;
+        }
+        
+        nav a:hover {
+            background-color: #3498db;
+        }
+        
+        /* Conteúdo principal */
+        main {
+            padding: 3rem 0;
+        }
+        
+        section {
+            margin-bottom: 3rem;
+            background-color: white;
+            border-radius: 8px;
+            padding: 2rem;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        }
+        
+        h2 {
+            color: #2c3e50;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #3498db;
+        }
+        
+        h3 {
+            color: #3498db;
+            margin: 1.5rem 0 1rem;
+        }
+        
+        p {
+            margin-bottom: 1rem;
+        }
+        
+        ul {
+            margin-left: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        li {
+            margin-bottom: 0.5rem;
+        }
+        
+        /* Cards de conteúdo */
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+        
+        .card {
+            background-color: #f8f9fa;
+            border-left: 4px solid #3498db;
+            padding: 1.5rem;
+            border-radius: 4px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .card h3 {
+            margin-top: 0;
+            color: #2c3e50;
+        }
+        
+        /* Rodapé */
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 2rem;
+        }
+        
+        /* Responsividade */
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+            }
+            
+            header h1 {
+                font-size: 2rem;
+            }
+            
+            .cards {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Bloco 1 - Introdução à Inteligência Artificial</h1>
+            <p>Fundamentos e conceitos básicos da IA</p>
+        </div>
+    </header>
+    
+    <nav>
+        <div class="container">
+            <ul>
+                <li><a href="#introducao">Introdução</a></li>
+                <li><a href="#objetivos">Objetivos</a></li>
+                <li><a href="#conteudo">Conteúdo Programático</a></li>
+                <li><a href="#recursos">Recursos</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <main class="container">
+        <section id="introducao">
+            <h2>Introdução à Inteligência Artificial</h2>
+            <p>A Inteligência Artificial (IA) é um campo da ciência da computação que se dedica a criar sistemas capazes de realizar tarefas que normalmente exigiriam inteligência humana. Essas tarefas incluem reconhecimento de padrões, aprendizado, raciocínio e tomada de decisões.</p>
+            
+            <p>A IA tem evoluído rapidamente nas últimas décadas, impulsionada por avanços em algoritmos, poder de processamento e disponibilidade de grandes volumes de dados. Hoje, a IA está presente em diversas áreas, desde assistentes virtuais até diagnósticos médicos e carros autônomos.</p>
+            
+            <div class="cards">
+                <div class="card">
+                    <h3>O que é IA?</h3>
+                    <p>A Inteligência Artificial refere-se à capacidade de máquinas executarem tarefas cognitivas associadas à mente humana, como perceber, raciocinar, aprender e resolver problemas.</p>
+                </div>
+                <div class="card">
+                    <h3>História da IA</h3>
+                    <p>O campo da IA foi formalmente fundado em 1956, mas suas raízes remontam à filosofia, matemática e psicologia. Desde então, passou por vários "invernos" e "primaveras" de desenvolvimento.</p>
+                </div>
+                <div class="card">
+                    <h3>Aplicações da IA</h3>
+                    <p>A IA está presente em muitos aspectos da vida moderna, incluindo sistemas de recomendação, reconhecimento de voz, diagnósticos médicos, finanças e muito mais.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="objetivos">
+            <h2>Objetivos de Aprendizado</h2>
+            <p>Ao final deste bloco, os participantes serão capazes de:</p>
+            
+            <ul>
+                <li>Compreender os conceitos fundamentais da Inteligência Artificial</li>
+                <li>Identificar as principais áreas e aplicações da IA</li>
+                <li>Diferenciar entre IA fraca e IA forte</li>
+                <li>Reconhecer os marcos históricos no desenvolvimento da IA</li>
+                <li>Entender os princípios básicos do aprendizado de máquina</li>
+                <li>Analisar os impactos éticos e sociais da IA</li>
+            </ul>
+            
+            <h3>Habilidades Desenvolvidas</h3>
+            <p>Este bloco ajudará a desenvolver habilidades de pensamento crítico sobre tecnologia, compreensão de sistemas inteligentes e capacidade de analisar problemas sob a perspectiva da IA.</p>
+        </section>
+        
+        <section id="conteudo">
+            <h2>Conteúdo Programático</h2>
+            
+            <h3>1. Fundamentos da Inteligência Artificial</h3>
+            <ul>
+                <li>Definições e conceitos básicos</li>
+                <li>História e evolução da IA</li>
+                <li>IA fraca vs. IA forte</li>
+                <li>Teste de Turing e suas implicações</li>
+            </ul>
+            
+            <h3>2. Abordagens em IA</h3>
+            <ul>
+                <li>IA simbólica vs. IA conexionista</li>
+                <li>Sistemas baseados em regras</li>
+                <li>Redes neurais artificiais</li>
+                <li>Algoritmos genéticos</li>
+            </ul>
+            
+            <h3>3. Aprendizado de Máquina</h3>
+            <ul>
+                <li>Conceitos fundamentais de ML</li>
+                <li>Aprendizado supervisionado vs. não supervisionado</li>
+                <li>Classificação e regressão</li>
+                <li>Avaliação de modelos</li>
+            </ul>
+            
+            <h3>4. Aplicações Práticas</h3>
+            <ul>
+                <li>Processamento de linguagem natural</li>
+                <li>Visão computacional</li>
+                <li>Sistemas de recomendação</li>
+                <li>Robótica inteligente</li>
+            </ul>
+            
+            <h3>5. Ética e Futuro da IA</h3>
+            <ul>
+                <li>Viés algorítmico e justiça</li>
+                <li>Privacidade e segurança</li>
+                <li>Impacto no mercado de trabalho</li>
+                <li>IA explicável e responsável</li>
+            </ul>
+        </section>
+        
+        <section id="recursos">
+            <h2>Recursos de Aprendizado</h2>
+            
+            <div class="cards">
+                <div class="card">
+                    <h3>Leituras Recomendadas</h3>
+                    <ul>
+                        <li>Inteligência Artificial - Uma Abordagem Moderna</li>
+                        <li>Machine Learning Yearning</li>
+                        <li>Artificial Intelligence: A Guide for Thinking Humans</li>
+                    </ul>
+                </div>
+                
+                <div class="card">
+                    <h3>Ferramentas</h3>
+                    <ul>
+                        <li>Python para IA</li>
+                        <li>Bibliotecas: TensorFlow, PyTorch</li>
+                        <li>Ambientes Jupyter Notebook</li>
+                        <li>Frameworks de visualização</li>
+                    </ul>
+                </div>
+                
+                <div class="card">
+                    <h3>Atividades Práticas</h3>
+                    <ul>
+                        <li>Implementação de algoritmos simples</li>
+                        <li>Análise de datasets</li>
+                        <li>Desenvolvimento de modelos de ML</li>
+                        <li>Estudos de caso reais</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <div class="container">
+            <p>Bloco 1 - Introdução à Inteligência Artificial</p>
+            <p>Desenvolvido para fins educacionais</p>
+        </div>
+    </footer>
+</body>
+</html>
